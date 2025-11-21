@@ -1,0 +1,35 @@
+
+body { margin:0; font-family:Arial; background:#f5f5f5; color:#111; }
+.hero { text-align:center; padding:40px; }
+.profile-pic { width:160px; height:160px; border-radius:50%; border:4px solid #38bdf8; }
+
+.relocate { font-weight:bold; color:#38bdf8; }
+.navbar { display:flex; justify-content:center; gap:20px; background:#1e293b; padding:15px; }
+.navbar a { color:#38bdf8; text-decoration:none; font-weight:bold; }
+
+.card { background:white; padding:20px; margin:30px auto; max-width:900px; border-radius:10px; animation:fade 1s ease-in-out; }
+
+.project-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px; }
+.project-card { background:#e2e8f0; padding:20px; border-radius:10px; text-align:center; transition:transform .3s; }
+.project-card:hover { transform:scale(1.05); }
+
+.cv-btn {
+  background:#38bdf8;
+  padding:10px 20px;
+  color:black;
+  font-weight:bold;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+.fade-in { animation:fade-in 1.5s ease-in-out; }
+.slide-up { animation:slide-up 1s ease; }
+.slide-down { animation:slide-down 1s ease; }
+.zoom { animation:zoom-in 1.2s ease; }
+
+@keyframes fade-in { from {opacity:0;} to {opacity:1;} }
+@keyframes slide-up { from {transform:translateY(20px); opacity:0;} to {transform:translateY(0); opacity:1;} }
+@keyframes slide-down { from {transform:translateY(-20px); opacity:0;} to {transform:translateY(0); opacity:1;} }
+@keyframes zoom-in { from {transform:scale(.8); opacity:0;} to {transform:scale(1); opacity:1;} }
+
+footer { text-align:center; padding:20px; margin-top:40px; }
